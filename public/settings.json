@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ZenlessZoneZeroTool2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "cnqp-c780"
+}
