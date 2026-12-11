@@ -1,0 +1,3 @@
+# runtime pins for zenless-zone-zero-tool-2026 (8uaf-a56050)
+tomli; python_version < '3.11'
+# 2rrp-6ede
