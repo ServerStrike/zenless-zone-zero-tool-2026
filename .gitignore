@@ -1,0 +1,8 @@
+# 8uaf-a56050
+*.log
+.venv/
+*.pyc
+*.tsbuildinfo
+composer.lock
+.DS_Store
+# 6a6g-a5a3
